@@ -1,3 +1,5 @@
-Current Discord Bots that have been made.
+Current Discord Bots that have been made. Update notes follow a general guideline. If a command is finished with non-groundbreaking bugs or (hopefully) without bugs, there will not be any notes next to it. However, if it still buggy and has been pushed to development, it can be in one of two states. 
+* If it is labelled as **Experimental**, the command is not fully realized. It works for the most part and can be used in a normal environment but it is not bug-proof yet. It is close, but not quite there.
+* If it is labelled as **WIP**, the command is currently a Work In Progress(WIP). Either there is a placeholder command, or it doesn't work at all, or something of that nature and should not be used. 
 
 [Update Notes for Potater Bot](https://github.com/PGreatness/potential-adventure/wiki/Potater-Bot-Update-Notes)
