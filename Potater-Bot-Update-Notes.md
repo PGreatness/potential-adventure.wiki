@@ -1,3 +1,17 @@
+January 2020 Version 1.1.0
+=============
+Hello everyone! Happy New Year and happy holidays to all who celebrate it so! We have some exciting changes to show you and hope that you find it exciting too! One of the most anticipated and highly sought after features of Potater-Bot is music playing capabilities. Now, we have fixed the music player inside of the bot and you can now easily listen to music. 
+
+**One of the major design changes is in response to some users' complaints about not being able to listen to music while in a voice chat with their fellow server members.** Previously, we had addressed this issue by automatically moving players to the designated Music Voice Channel and playing music there in order to avoid disruptive music. However, based on feedback that we have received, we have chosen to scrap that mentality and instead, allow the music player to play in whichever voice channel you may be in! Now you can listen to music and start destroying those base defenses all at once, what a win!
+
+Some of the functions that were labelled as **WIP** have come out and been fully realized. These include **All the Music commands**. All music commands work as advertised. 
+
+*Note: The Music command __STOP__ has been changed to __SKIP__*
+
+***
+
+The Potater-Bot team is currently looking for volunteers to assist in making Potater-Bot be as useful as possible. If you would like to apply, please reach out to [PGreatness on GitHub](https://github.com/PGreatness). Potater-Bot itself is developed using JavaScript so anyone who has experience in the language is highly recommended to apply. If you are a quick learner and willing to invest a significant portion of time in this project, you are also recommended to apply!
+
 December 2019 Version 1.0.0
 =============
 Hello and welcome to the first update notes for Potater Bot! Since this is a bulk update note, we will be breezing through most of the new material. This update is very late in the making (2 years!) but nonetheless it will go through many of the new features that Potater Bot has.
