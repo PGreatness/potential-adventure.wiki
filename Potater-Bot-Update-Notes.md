@@ -1,3 +1,8 @@
+January 2020 Version 1.2.0
+=============
+Hello again everyone! This isn't a major change but a specific change to a beloved feature: the **play** command. 
+The play command now has the ability to tell you the _duration_ of the current song! However, this change has made previous versions of [Jukebox.json](https://github.com/PGreatness/potential-adventure/blob/master/Discord%20Bots/Potater-Bot/Current%20Version/Requests/Jukebox.json) incompatible, so please delete them when updating.
+
 January 2020 Version 1.1.0
 =============
 Hello everyone! Happy New Year and happy holidays to all who celebrate it so! We have some exciting changes to show you and hope that you find it exciting too! One of the most anticipated and highly sought after features of Potater-Bot is music playing capabilities. Now, we have fixed the music player inside of the bot and you can now easily listen to music. 
