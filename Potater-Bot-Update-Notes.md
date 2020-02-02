@@ -1,3 +1,22 @@
+February 2020 Version 1.2.1
+=============
+Good morning everyone! This update note is being sent out during 12:07 AM EST so hopefully this will be a welcome gift. Since the previous month's revamping of the _play_ function which now allows the duration of the current song to be seen, we have added three new commands and revisited an underused yet important one! The new commands that the Potater-Bot proudly sponsors are the **loop**, **loopall**, and **dc** commands! Since a how-to for those specific commands haven't been shipped alongside them as of yet, we will spend a little while on them.
+* **!loop**
+
+Toggles the looping functionality. Loops the first song in the song queue. This looping cannot be stopped by a simple disconnect. To turn it off, simply call the **loop** function again or turn on **loopall** to loop the entire queue instead. 
+* **!loopall**
+
+Toggles the looping functionality of the entire queue. While this is active, the entire queue will loop, with the current song being added to the end of the queue. Note that this command turns off the **loop** command that was previously mentioned.
+* **!dc**
+
+Disconnects the bot from the current voice channel that it is connected to. The user calling the disconnect has to be in the same voice channel as the bot (can't give in to the pranksters)!
+
+Those are all the new features that are implemented at the time of this update, but do expect more as we work out others, such as a shuffle command! Now, on to the revisited command: **report**! This was a little used command since much of the functionality of it was not present when we shipped it out. Now, we are happy to say that we can move **report** away from the WIP label and say that it is completed! Report has three levels of warnings. The user will have reported infractions of the BNBR Policy aggregated until the first gate which occurs at the 3rd report. At that time, the user will be muted and given the role of "time out" to signify it so. On the 5th report, the user will be kicked from the server but will be able to rejoin as the lowest level role on the server. On the 8th and final report, the user will be banned from the server and all their messages from the prior 3 days will be erased to preserve the integrity of the server. For those worried about being reported in times of duress, worry not! The reports are refreshed on a monthly basis so as long as you are good for a month, you will be considered rehabilitated and the reports against you will be removed. 
+
+There are much more that we as a team are planning for the future of Potater-Bot but each moment of it is only done through your support! If you want to assist in the creation of our bot, feel free to contact the team. Even words of encouragement or love are very much welcome!
+
+As for now, thank you for following the development of Potater-Bot!
+
 January 2020 Version 1.2.0
 =============
 Hello again everyone! This isn't a major change but a specific change to a beloved feature: the **play** command. 
