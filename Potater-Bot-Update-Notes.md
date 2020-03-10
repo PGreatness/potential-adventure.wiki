@@ -1,3 +1,10 @@
+March 2020 Version 1.2.1
+=============
+Hello everyone. I've been feeling a little down lately due to personal reasons. That, coupled with it being Midterms Month, has prevented me from updating the Potater-Bot any further this month. However, I will get working on it as soon as I can! Right now is probably the best time for me to ask for help from any who wishes to do so. Potater-Bot is still being developed by only me, and I would appreciate it greatly if any additions, pull requests, suggestions were to show up.
+The only major news that I can deliver now is that Potater-Bot can now work on multiple servers at once! The code just needs to be running, and the bot should be able to handle itself on any server. If any problems do pop up, feel free to let me know!
+
+As always, thank you for following the development of Potater-Bot!
+
 February 2020 Version 1.2.1
 =============
 Good morning everyone! This update note is being sent out during 12:07 AM EST so hopefully this will be a welcome gift. Since the previous month's revamping of the _play_ function which now allows the duration of the current song to be seen, we have added three new commands and revisited an underused yet important one! The new commands that the Potater-Bot proudly sponsors are the **loop**, **loopall**, and **dc** commands! Since a how-to for those specific commands haven't been shipped alongside them as of yet, we will spend a little while on them.
